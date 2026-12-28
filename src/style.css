@@ -1,3 +1,9 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 5;
+}
+
 .header {
     background-color: green;
     padding: 20px;
@@ -9,4 +15,14 @@
     color: white;
     font-size: 36px;
     margin: 0;
+}
+
+.header p {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.navbar {
+    background-color: #333;
 }
